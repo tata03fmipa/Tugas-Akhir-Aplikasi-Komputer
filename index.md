@@ -1,10 +1,10 @@
 # Laporan Praktikum Euler Math Toolbox (EMT)
 
-**Nama:** [Nama Lengkap]
+**Nama:** [Dita Nur Astuti]
 
 **Kelas:** Matematika B
 
-**NIM:** [NIM]
+**NIM:** [25030630003]
 
 Repositori ini berisi kumpulan hasil pengerjaan tugas akhir mata kuliah Aplikasi Komputer menggunakan Euler Math Toolbox (EMT).
 
